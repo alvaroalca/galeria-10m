@@ -1,0 +1,6 @@
+html, body { margin: 0; height: 100%; background: #1b1c1c; overflow: hidden; font: 15px/1.3 system-ui, sans-serif; }
+canvas { display: block; }
+body.apuntando canvas { cursor: none; }
+#pista { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); margin: 0;
+         padding: 8px 14px; border-radius: 4px; background: rgb(20 21 21 / 0.8); color: #e4e2dc; white-space: nowrap; }
+#carga { position: fixed; inset: 0; display: grid; place-items: center; color: #aaa; }
