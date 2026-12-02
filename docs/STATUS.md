@@ -1,5 +1,9 @@
 # Estado
 
+## Publicado (2026-12-02)
+
+Repo público, demo en `alvaroalcaraz.com/galeria/` y ficha con captura en el portfolio (verificadas en preview y producción, sin errores de consola), breve en el perfil de GitHub. Texturas de normal y rugosidad a 512 px: el glb pesa 3,5 MB. Pendiente: reel de la ficha con how-to-make-promo-video.
+
 ## Hito 1: bloqueo en gris (cerrado, 2026-12-02)
 
 Paso Blender → glb → web validado. Escala y encuadre aprobados por Álvaro.

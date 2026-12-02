@@ -16,6 +16,11 @@ Galería de tiro de pistola de aire a 10 m en el navegador. Escena modelada en B
 python -m http.server 8010 -d web
 ```
 
+## Publicación
+
+- Repo público `alvaroalca/galeria-10m`. Demo en `alvaroalcaraz.com/galeria/` y ficha en `/projects/galeria-10m/` del portfolio (`C:\Mis Proyectos\pagina web promocion`), breve en el perfil de GitHub.
+- La demo del portfolio es una **copia** de `web/` en `public/galeria/`: tras cambiar la web hay que volver a copiarla y desplegar con el flujo dev → main de aquel repo. Bajo su CSP no hay nada en línea (sin `importmap` ni `<style>`), y `connect-src` lleva `blob:` porque GLTFLoader lee las texturas del glb con fetch sobre URLs `blob:`.
+
 ## Convenciones
 
 - Unidades en metros. En Blender: +Y hacia el blanco, Z arriba. La línea de tiro es el borde lejano de la mesa (y = 0,6) y el blanco está a 10 m de ella.
